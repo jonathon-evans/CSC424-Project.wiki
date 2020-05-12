@@ -1,4 +1,5 @@
 # Linetracker APIs:
+NOTE: Unix timestamps need to be in whole seconds (divide Javascript timestamp by 1000).
 ## Random Valid Timestamp:
 ### /api/timestamp
 
@@ -27,6 +28,8 @@ Returns: Instantaneous Results
 ```
 ##### ?loc=<FR|SB>&time=<unix_timestamp>&span=hourly
 Returns: Hourly Average of Results for Past 11 Hours
+
+NOTE: This query will floor the time to the nearest hour.
 ```JSON
 {
 "unix_timestamp-10h":[0-5],
