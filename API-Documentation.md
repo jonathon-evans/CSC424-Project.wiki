@@ -9,7 +9,7 @@ Returns:
 ```
 ***
 ## Image DB Access:
-### /ImgDB/<FR|SB><unix_timestamp>.jpg
+### /api/ImgDB/<FR|SB><unix_timestamp>.jpg
 
 Returns: `image/jpeg`
 ***
